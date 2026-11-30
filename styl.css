@@ -1,0 +1,105 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Overpass:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+   margin: 0;
+    padding: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family:'Overpass' sans-serif ;
+}
+.barati{
+    width:499px;
+    height: 296px;
+    margin: 100px;
+   background-color: black;
+   border-radius: 13px;
+}
+  .dizaini{
+    display: flex;
+    justify-content: space-between;
+  .marjvena{
+    border-radius: 13px 0px 0px 0px;
+ }
+ .marcxena{
+     border-radius: 0px 13px 0px 0px;
+ }
+ p{
+    margin: 2px;
+    font-family: Overpass;
+    color: aliceblue;
+    font-size: 25px;
+    
+ }
+  }
+
+.cifrebi{
+    margin:25px;
+    width: 350px;
+    height: 60px;
+    /* background-color: aqua; */
+ 
+    .baratis_cifrebi{
+font-size: 25px;
+color: aliceblue;
+font-family: Overpass;
+    }
+    .saxeli{
+        font-size: 16px;
+        color: #FFFFFF;
+        font-family: Overpass;
+        
+    }
+}
+.monacemebi{
+display: flex;
+justify-content: center;
+align-items: center;
+gap: 1px;
+}
+
+.Cipi {
+    width:200px;
+    height: 72px;
+    display: flex;
+    justify-content: center;
+    /* background-color: aqua; */
+.chip{
+    width: 57px;
+}
+    
+}
+.vadebi{
+    margin: 25px;
+    width: 450px;
+    height: 50px;
+   
+    display: flex;
+    justify-content:space-between;
+    align-items: center;
+    .damzadebis{
+        display: flex;
+    justify-content:space-between;
+    align-items: center;
+    gap: 10px;
+    }
+    .warwera{
+        font-family: Overpass ;
+        font-size: 8px;
+        color: #FFFFFF;
+    }
+    .Tarigi{
+        font-family: Overpass ;
+        font-size: 15px;
+        color: #FFFFFF;
+    }
+    .gauqmebis{
+        display: flex;
+    justify-content:space-between;
+    align-items: center;
+    gap: 10px;
+    
+    }
+}
+.masterqardi{
+
+
+}
