@@ -1,0 +1,276 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter', sans-serif;
+    box-sizing: border-box;
+}
+.kinoteatri{
+    width: 390px;
+    height: 496px;
+    background: linear-gradient(180deg,  #130B2B 0%, #2E1371 100%);
+  
+  
+
+.mnishvnelobebi{
+    width: 310px;
+    height: 50px;
+    margin: 32px  40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    p{
+        color: #FFFFFFDE;
+        font-size: 15px;
+      
+    }
+.Available{
+    width: 90px;
+    height: 23px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .tetri_wre{
+        width: 10px;
+        height: 10px;
+        background-color: beige;
+        border-radius: 50%;
+    }
+}
+.Reserved{
+    width: 90px;
+    height: 23px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .vardisferi_wre{
+         width: 10px;
+        height: 10px;
+        background-color: #B6116B;
+        border-radius: 50%;
+    }
+
+}
+.Selected{
+     width: 90px;
+    height: 23px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .mwvane_wre{
+         width: 10px;
+        height: 10px;
+        background-color: #60FFCA;
+        border-radius: 50%;
+    }
+}
+
+}
+.skamebi{
+    width: 350px;
+    height: 150px;
+    margin: 20px;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    gap: 20px;
+  
+    
+ 
+}
+        
+ .riadebi{
+        width: 350px;
+        height: 22px;
+        display: flex;
+        flex-direction: row;     /* სკამები ჩაეწყობა გვერდი-გვერდ */
+        gap: 10px;               /* სკამებს შორის დაშორება */
+        justify-content: center; /* ცენტრში გასწორება */
+}
+
+    .skami{
+    width: 30px;
+    height: 22px;
+    position: relative;
+
+    .sazurge{
+        width: 30px;
+        height: 8px;
+        background-color: #B6116B;
+        border-radius: 16px 16px 0px 0px;
+    }
+    .tetri_sazurge{
+         width: 30px;
+        height: 8px;
+        background-color: #FFFFFF;
+        border-radius: 16px 16px 0px 0px;
+    }
+    .mwvane_sazurge{
+        width: 30px;
+        height: 8px;
+        background-color: #60FFCA;
+        border-radius: 16px 16px 0px 0px;
+    }
+
+    .fexebi{
+        width: 6px;
+        height: 14px;
+         background-color: #B6116B;
+       position: relative;
+        border-radius: 0px 0px 2px 2px;
+
+    }
+    .tetri_fexebi{
+         width: 6px;
+        height: 14px;
+         background-color: #FFFFFF;
+       position: relative;
+        border-radius: 0px 0px 2px 2px;
+    }
+.mwvane_fexebi{
+     width: 6px;
+        height: 14px;
+         background-color: #60FFCA;
+       position: relative;
+        border-radius: 0px 0px 2px 2px;
+}
+    .fexebi_2{
+        width: 6px;
+        height: 14px;
+         background-color: #B6116B;
+        position: relative;
+        left: 24px;
+        top: -14px;
+        border-radius: 0px 0px 2px 2px;
+       
+    }
+    .tetri_fexebi_2{
+         width: 6px;
+        height: 14px;
+         background-color: #FFFFFF;
+        position: relative;
+        left: 24px;
+        top: -14px;
+        border-radius: 0px 0px 2px 2px;
+    }
+    .mwvane_fexebi_2{        
+         width: 6px;
+        height: 14px;
+         background-color: #60FFCA;
+        position: relative;
+        left: 24px;
+        top: -14px;
+        border-radius: 0px 0px 2px 2px;
+    }
+          .dashoreba{
+         width: 20px;
+         height: 17px;
+         background-color:#1f0f49;
+         position: absolute;
+         left: 5px;
+         top: 6px;
+         border-radius: 2px 2px 0px 0px;
+    }
+    .dasajdomi{
+        width: 18px;
+        height: 17px;
+        background-color: #B6116B;
+        position: absolute;
+        left: 6px;
+        top: 7px;
+        border-radius:  0px 0px 5px  5px;
+        
+    }
+    .tetri_dasajdomi{
+         width: 18px;
+        height: 17px;
+        background-color:  #FFFFFF;
+        position: absolute;
+        left: 6px;
+        top: 7px;
+       border-radius:  0px 0px 5px  5px;
+    }
+    .mwvane_dasajdomi{
+           width: 18px;
+        height: 17px;
+        background-color:  #60FFCA;
+        position: absolute;
+        left: 6px;
+        top: 7px;
+       border-radius:  0px 0px 5px  5px;
+    }
+    }
+    .riadebi_meotxe{
+        width: 310px;
+        height: 22px;
+        display: flex;
+        flex-direction: row;    
+        gap: 10px;               
+        justify-content: center; 
+       
+    .skami{
+    width: 30px;
+    height: 22px;
+    position: relative;
+
+    .sazurge{
+        width: 30px;
+        height: 8px;
+        background-color: #B6116B;
+        border-radius: 16px 16px 0px 0px;
+    }
+    .fexebi{
+        width: 6px;
+        height: 14px;
+         background-color: #B6116B;
+       position: relative;
+        border-radius: 0px 0px 2px 2px;
+
+    }
+    .fexebi_2{
+        width: 6px;
+        height: 14px;
+         background-color: #B6116B;
+        position: relative;
+        left: 24px;
+        top: -14px;
+        border-radius: 0px 0px 2px 2px;
+       
+    }
+    
+    }
+   
+    }
+
+    .riadebi_mexute{
+        width: 350px;
+        height: 22px;
+        margin: 20px;
+        display: flex;
+        flex-direction: row;    
+        gap: 10px;    
+         
+    }
+.meeqvse_riadi{
+     width: 270px;
+        height: 22px;
+        margin: 5px 60px;
+        display: flex;
+        flex-direction: row;    
+        gap: 10px;    
+     
+
+}
+.screen-container{
+  width: 350px;
+  height: 100px;
+  position: absolute;
+  left: 20px;
+  border-bottom: 5px solid #ff4fb8;
+  border-radius: 0 0 50% 50% / 0 0 40% 40%;
+  filter: drop-shadow(0 0 10px #ff4fb8);
+}
+}

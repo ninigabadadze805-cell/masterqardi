@@ -1,0 +1,81 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.body {
+  font-family: sans-serif;
+}
+.ekrani{
+  margin: 60px 150px;
+}
+.riadebi {
+  margin: 40px;
+}
+.riadi {
+  display: flex;          
+  align-items: center;    
+  margin-bottom: 12px;
+}
+.riadi-gap{
+  display: flex;
+  align-items: center;
+  margin-bottom: 50px;
+}
+.pirveli-riadi{
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.meore-riadi{
+    display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.mesame-riadi{
+    display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.meotxe-riadi{
+     display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.mexute-riadi{
+     display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.meeqvse_riadi{
+     display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+}
+.aso {
+  width: 30px;
+}
+
+.skamebi {
+  display: flex;
+  gap: 10px;
+  width: 450px;
+  justify-content: center;
+}
+
+
+.skami{
+
+    width: 31px;
+    height: 31px;
+    border-radius: 6px;
+    background-color: #DAE6FF;
+    display: flex;                  
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+.skami:hover {
+  background-color: #0c49cd;   
+}
